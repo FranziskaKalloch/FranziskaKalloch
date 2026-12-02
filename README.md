@@ -1,14 +1,18 @@
-<h1 align="center">Hi 👋, ich bin Franzy</h1>
+<h1 align="center">Hi 👋, ich bin Franziska</h1>
 
 <h3 align="center">
-  Angehende Full Stack Developerin aus Hamburg
+  Full Stack Developerin aus Hamburg
 </h3>
 
 <p align="center">
-  Ich entwickle responsive Webanwendungen mit Angular und TypeScript
-  und vertiefe meine Backend-Kenntnisse mit Python, Django und Django REST Framework.
+  Ich entwickle responsive Webanwendungen mit Angular, TypeScript und JavaScript
+  sowie REST-APIs mit Python, Django und Django REST Framework.
   <br>
-  Meine vier Backend-Projekte Kanmind, Coderr, Quizly und Videoflix sind erfolgreich abgenommen.
+  Meine Projekte verbinden benutzerfreundliche Oberflächen mit klar strukturierten Backends.
+</p>
+
+<p align="center">
+  <a href="https://www.franziska-kalloch.de/">Mein Portfolio ansehen</a>
 </p>
 
 <p align="center">
@@ -22,25 +26,43 @@
 
 ## 👩‍💻 Über mich
 
-- 🎓 Ich absolviere eine Weiterbildung zur **Full Stack Developerin**
-- 💻 Im Frontend arbeite ich mit **Angular, TypeScript und SCSS**
-- 🐍 Im Backend beschäftige ich mich mit **Python, Django und Django REST Framework**
-- 🗄️ Für die Datenverwaltung nutze ich **Django** und arbeite im aktuellen Projekt mit **PostgreSQL**
-- 🌱 Aktuell vertiefe ich **REST-APIs, Authentifizierung, Hintergrundverarbeitung und Videostreaming**
-- 🎯 Mein Ziel ist es, als **Full Stack Developerin** zu arbeiten
+- 💻 **Frontend:** Angular, TypeScript, JavaScript, HTML, CSS und SCSS
+- 🐍 **Backend:** Python, Django und Django REST Framework
+- 🗄️ **Datenbanken:** PostgreSQL, SQLite und Supabase
+- 🔐 **API-Entwicklung:** REST-APIs, Authentifizierung und Berechtigungen
+- 🎬 **Medienverarbeitung:** Hintergrundaufgaben mit Django RQ und Redis, FFmpeg und HLS-Streaming
+- 🛠️ **Tools:** Git, GitHub und Docker
 - 📍 Hamburg, Deutschland
 
 ---
 
 ## 🚀 Meine Projekte
 
+### 🌐 Persönliches Portfolio
+
+[www.franziska-kalloch.de](https://www.franziska-kalloch.de/)
+
+Mein Entwicklerinnen-Portfolio mit Informationen über mich,
+meine Fähigkeiten und meine Projekte.
+
+**Funktionen:**
+
+- Responsive Design
+- Deutsche und englische Sprachversion
+- Projektübersicht
+- Kontaktformular
+- Wiederverwendbare Angular-Komponenten
+
+**Technologien:**
+
+`Angular` · `TypeScript` · `SCSS` · `ngx-translate`
+
+<br>
+
 ### 🎬 Videoflix – Backend einer Videostreaming-Plattform
 
-Videoflix ist mein abgeschlossenes Backend-Abschlussprojekt der Weiterbildung:
-eine Videostreaming-Plattform im Stil von Netflix.
+Das Backend einer Videostreaming-Plattform im Stil von Netflix.
 Ein bereitgestelltes Frontend wird über eine REST-API angebunden.
-
-**Status:** abgeschlossen und erfolgreich abgenommen
 
 [Repository ansehen](https://github.com/FranziskaKalloch/Videoflix)
 
@@ -66,8 +88,6 @@ Ein bereitgestelltes Frontend wird über eine REST-API angebunden.
 Eine REST-API für die Verwaltung von Boards, Aufgaben und Kommentaren.
 Authentifizierung und Berechtigungen regeln den Zugriff auf die Daten.
 
-**Status:** abgeschlossen und erfolgreich abgenommen
-
 [Repository ansehen](https://github.com/FranziskaKalloch/KanMind)
 
 **Funktionen:**
@@ -88,8 +108,6 @@ Authentifizierung und Berechtigungen regeln den Zugriff auf die Daten.
 
 Eine REST-API für einen Marktplatz, auf dem Anbieter Dienstleistungen
 veröffentlichen und Kunden Bestellungen aufgeben sowie Bewertungen hinterlassen.
-
-**Status:** abgeschlossen, erfolgreich abgenommen und deployed
 
 [Repository ansehen](https://github.com/FranziskaKalloch/Coderr) · [Live-Demo öffnen](https://coderr.franziska-kalloch.de/)
 
@@ -114,8 +132,6 @@ Eine REST-API, die die Audiospur eines YouTube-Videos verarbeitet,
 lokal mit Whisper transkribiert und mit Gemini ein Quiz mit zehn Fragen
 und jeweils vier Antwortmöglichkeiten erstellt.
 
-**Status:** abgeschlossen und erfolgreich abgenommen
-
 [Repository ansehen](https://github.com/FranziskaKalloch/Quizly)
 
 **Funktionen:**
@@ -137,7 +153,8 @@ und jeweils vier Antwortmöglichkeiten erstellt.
 ### 📋 Join – Kanban Task Manager
 
 Eine responsive Task-Management-Anwendung, deren Frontend im Team entwickelt wurde.
-Aktuell entwickle ich dafür eigenständig ein Backend mit Django.
+
+**Status:** Frontend im Team entwickelt; eigenes Django-Backend in Entwicklung.
 
 **Funktionen:**
 
@@ -156,32 +173,11 @@ Aktuell entwickle ich dafür eigenständig ein Backend mit Django.
 
 `Angular` · `TypeScript` · `SCSS` · `Supabase` · `Python` · `Django` · `Git`
 
-<br>
-
-### 🌐 Persönliches Portfolio
-
-[www.franziska-kalloch.de](https://www.franziska-kalloch.de/)
-
-Mein Entwicklerinnen-Portfolio mit Informationen über mich,
-meine Fähigkeiten und meine Projekte.
-
-**Funktionen:**
-
-- Responsive Design
-- Deutsche und englische Sprachversion
-- Projektübersicht
-- Kontaktformular
-- Wiederverwendbare Angular-Komponenten
-
-**Technologien:**
-
-`Angular` · `TypeScript` · `SCSS` · `ngx-translate`
-
 ---
 
 ## 🛠️ Technologien und Tools
 
-Technologien, mit denen ich arbeite und die ich in meiner Weiterbildung vertiefe.
+Meine Kenntnisse und eingesetzten Werkzeuge für Frontend, Backend und Deployment.
 
 ### Frontend
 
@@ -201,7 +197,7 @@ Technologien, mit denen ich arbeite und die ich in meiner Weiterbildung vertiefe
   >
 </p>
 
-**Zusätzlich im aktuellen Backend-Projekt:**
+**Weitere Backend-Technologien:**
 
 `Django REST Framework` · `Django RQ` · `ffmpeg` · `HLS`
 
