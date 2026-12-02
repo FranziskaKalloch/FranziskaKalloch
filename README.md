@@ -8,7 +8,7 @@
   Ich entwickle responsive Webanwendungen mit Angular und TypeScript
   und vertiefe meine Backend-Kenntnisse mit Python, Django und Django REST Framework.
   <br>
-  Aktuell starte ich mit Videoflix mein Backend-Abschlussprojekt.
+  Meine vier Backend-Projekte Kanmind, Coderr, Quizly und Videoflix sind erfolgreich abgenommen.
 </p>
 
 <p align="center">
@@ -36,13 +36,15 @@
 
 ### 🎬 Videoflix – Backend einer Videostreaming-Plattform
 
-Mein aktuelles Abschlussprojekt der Weiterbildung:
-Ich entwickle das Backend einer Videostreaming-Plattform im Stil von Netflix.
+Videoflix ist mein abgeschlossenes Backend-Abschlussprojekt der Weiterbildung:
+eine Videostreaming-Plattform im Stil von Netflix.
 Ein bereitgestelltes Frontend wird über eine REST-API angebunden.
 
-**Status:** in Entwicklung
+**Status:** abgeschlossen und erfolgreich abgenommen
 
-**Geplante Funktionen:**
+[Repository ansehen](https://github.com/FranziskaKalloch/Videoflix)
+
+**Funktionen:**
 
 - Registrierung mit E-Mail-Aktivierung
 - Login, Logout und tokenbasierte Authentifizierung
@@ -56,6 +58,79 @@ Ein bereitgestelltes Frontend wird über eine REST-API angebunden.
 **Projekt-Stack:**
 
 `Python` · `Django` · `Django REST Framework` · `PostgreSQL` · `Redis` · `Django RQ` · `ffmpeg` · `Docker`
+
+<br>
+
+### 📋 Kanmind – Backend für Kanban-Aufgabenverwaltung
+
+Eine REST-API für die Verwaltung von Boards, Aufgaben und Kommentaren.
+Authentifizierung und Berechtigungen regeln den Zugriff auf die Daten.
+
+**Status:** abgeschlossen und erfolgreich abgenommen
+
+[Repository ansehen](https://github.com/FranziskaKalloch/KanMind)
+
+**Funktionen:**
+
+- Registrierung und Login mit tokenbasierter Authentifizierung
+- Boards erstellen und verwalten
+- Aufgaben erstellen, bearbeiten und löschen
+- Aufgaben zuweisen und Verantwortliche für die Prüfung festlegen
+- Aufgaben kommentieren und eigene Kommentare löschen
+
+**Projekt-Stack:**
+
+`Python` · `Django` · `Django REST Framework` · `SQLite`
+
+<br>
+
+### 💼 Coderr – Backend eines Dienstleistungsmarktplatzes
+
+Eine REST-API für einen Marktplatz, auf dem Anbieter Dienstleistungen
+veröffentlichen und Kunden Bestellungen aufgeben sowie Bewertungen hinterlassen.
+
+**Status:** abgeschlossen, erfolgreich abgenommen und deployed
+
+[Repository ansehen](https://github.com/FranziskaKalloch/Coderr) · [Live-Demo öffnen](https://coderr.franziska-kalloch.de/)
+
+**Funktionen:**
+
+- Registrierung und Login mit tokenbasierter Authentifizierung
+- Kunden- und Anbieterprofile
+- Angebote mit Basic-, Standard- und Premium-Paketen
+- Bestellungen mit Statusverwaltung
+- Bewertungen und Plattformstatistiken
+- API-Dokumentation mit Swagger UI und ReDoc
+
+**Projekt-Stack:**
+
+`Python` · `Django` · `Django REST Framework` · `SQLite`
+
+<br>
+
+### 🧠 Quizly – Quizgenerierung aus YouTube-Videos
+
+Eine REST-API, die die Audiospur eines YouTube-Videos verarbeitet,
+lokal mit Whisper transkribiert und mit Gemini ein Quiz mit zehn Fragen
+und jeweils vier Antwortmöglichkeiten erstellt.
+
+**Status:** abgeschlossen und erfolgreich abgenommen
+
+[Repository ansehen](https://github.com/FranziskaKalloch/Quizly)
+
+**Funktionen:**
+
+- Registrierung, Login, Logout und Token-Erneuerung
+- JWT-Authentifizierung über HttpOnly-Cookies
+- Quizgenerierung aus YouTube-URLs
+- Eigene Quizze auflisten und abrufen
+- Quiztitel und Beschreibungen bearbeiten
+- Quizze und zugehörige Fragen löschen
+- Eigentümerbasierte Zugriffsrechte
+
+**Projekt-Stack:**
+
+`Python` · `Django` · `Django REST Framework` · `yt-dlp` · `FFmpeg` · `Whisper` · `Gemini API`
 
 <br>
 
@@ -85,7 +160,7 @@ Aktuell entwickle ich dafür eigenständig ein Backend mit Django.
 
 ### 🌐 Persönliches Portfolio
 
-wwww.franziska-kalloch.de
+[www.franziska-kalloch.de](https://www.franziska-kalloch.de/)
 
 Mein Entwicklerinnen-Portfolio mit Informationen über mich,
 meine Fähigkeiten und meine Projekte.
